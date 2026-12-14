@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "stupidblocks:block/silly_block",
+    "particle": "stupidblocks:block/silly_block"
+  }
+}

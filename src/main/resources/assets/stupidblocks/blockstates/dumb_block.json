@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "stupidblocks:block/dumb_block" }
+  }
+}
